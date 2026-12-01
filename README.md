@@ -36,10 +36,7 @@ I enjoy turning an idea into working software, understanding how systems fit tog
 
 ## 📂 Featured Projects
 
-[![Meridian](https://github-readme-stats.vercel.app/api/pin/?username=notebookworrk-cyber&repo=notebookworrk-cyber.github.io&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE&border_color=164E63)](https://github.com/notebookworrk-cyber/notebookworrk-cyber.github.io)
-[![Gesture Link](https://github-readme-stats.vercel.app/api/pin/?username=notebookworrk-cyber&repo=gesture-link&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE&border_color=164E63)](https://github.com/notebookworrk-cyber/gesture-link)
-
-**✦ Meridian — Features & technical highlights**
+**✦ [Meridian](https://github.com/notebookworrk-cyber/notebookworrk-cyber.github.io) — Features & technical highlights**
 
 A local-first study planner — "the line between now and later".
 
@@ -51,7 +48,7 @@ A local-first study planner — "the line between now and later".
 **Skills:** HTML, CSS, JavaScript, PWA.
 **Live:** https://notebookworrk-cyber.github.io/
 
-**✦ Gesture Link — Features & technical highlights**
+**✦ [Gesture Link](https://github.com/notebookworrk-cyber/gesture-link) — Features & technical highlights**
 
 Indian Sign Language (ISL) hand signs → text & speech, in the browser.
 
@@ -62,10 +59,7 @@ Indian Sign Language (ISL) hand signs → text & speech, in the browser.
 **Skills:** TypeScript, MediaPipe, Web.
 **Live:** https://notebookworrk-cyber.github.io/gesture-link/
 
-[![Zoya 4.0](https://github-readme-stats.vercel.app/api/pin/?username=notebookworrk-cyber&repo=zoya-easy-code&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE&border_color=164E63)](https://github.com/notebookworrk-cyber/zoya-easy-code)
-[![Lucky Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=notebookworrk-cyber&repo=lucky-portfolio&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE&border_color=164E63)](https://github.com/notebookworrk-cyber/lucky-portfolio)
-
-**✦ Zoya 4.0 — Features & technical highlights**
+**✦ [Zoya 4.0](https://github.com/notebookworrk-cyber/zoya-easy-code) — Features & technical highlights**
 
 A beginner-friendly programming language and full-stack SDK for AI, automation, web, mobile, and game development.
 
@@ -73,7 +67,7 @@ A beginner-friendly programming language and full-stack SDK for AI, automation, 
 
 **Skills:** Python, SDK design.
 
-**✦ Lucky Portfolio — Features & technical highlights**
+**✦ [Lucky Portfolio](https://github.com/notebookworrk-cyber/lucky-portfolio) — Features & technical highlights**
 
 A 3D Gen-Z portfolio with live GitHub feed, project demos, and an AI chat.
 
@@ -102,8 +96,8 @@ A 3D Gen-Z portfolio with live GitHub feed, project demos, and an AI chat.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=notebookworrk-cyber&show_icons=true&hide_rank=true&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE&border_color=164E63&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notebookworrk-cyber&layout=compact&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&border_color=164E63" />
+  <img src="https://github-stats-extended.vercel.app/api?username=notebookworrk-cyber&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=notebookworrk-cyber&layout=compact&hide_border=true&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE" />
 </p>
 
 Activity cards are provided by an external service and may occasionally be unavailable. Language statistics reflect public repository code, not every language I know.
