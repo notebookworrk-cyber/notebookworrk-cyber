@@ -1,109 +1,55 @@
-![Lucky — Code • Build • Learn](banner.png)
+# Lucky
 
-[![Class 11 — Student](https://img.shields.io/badge/Class%2011-Student-2DD4BF?style=flat-square&labelColor=0B1D2A)](https://github.com/notebookworrk-cyber)
-[![Focus — Student Tools & AI](https://img.shields.io/badge/Focus-Student%20Tools%20%26%20AI-22D3EE?style=flat-square&labelColor=0B1D2A)](https://github.com/notebookworrk-cyber?tab=repositories)
-[![Mindset — Code • Build • Learn](https://img.shields.io/badge/Mindset-Code%20%E2%80%A2%20Build%20%E2%80%A2%20Learn-2DD4BF?style=flat-square&labelColor=0B1D2A)](https://github.com/notebookworrk-cyber)
+I build local-first software that helps people learn, focus and understand complex systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Lucky-2DD4BF?style=flat-square&logo=github&logoColor=white&labelColor=0B1D2A)](https://notebookworrk-cyber.github.io/lucky-portfolio/)
-[![Repositories](https://img.shields.io/badge/GitHub-Repositories-22D3EE?style=flat-square&logo=github&logoColor=white&labelColor=0B1D2A)](https://github.com/notebookworrk-cyber?tab=repositories)
+I'm a high-school developer working across Python and TypeScript. My projects tend to share a shape: they run on your machine, explain what they are doing, and avoid invented results. I care more about honest engineering and clear documentation than about how many stars a repository has.
 
----
+## Developer overview
 
-## ✦ About Me
+- **Local-first by default.** No mandatory account, cloud or telemetry in the tools I build.
+- **Evidence over claims.** Features are labelled by what actually works; limitations stay visible.
+- **Full-stack range.** Python services, React/TypeScript front ends, Electron and Godot games.
+- **Documentation as part of the product.** Architecture notes, status files and real screenshots where they exist.
 
-I'm **Lucky**, a **Class 11 student in Ghaziabad, India** — building AI tools for students, learning in public.
+## Strongest work
 
-I enjoy turning an idea into working software, understanding how systems fit together, and improving one project at a time. My interests include **student productivity, AI, games, and learning in public**.
+| Project | What it is | Stack |
+|---|---|---|
+| [Zoya](https://github.com/notebookworrk-cyber/zoya-easy-code) | Beginner-friendly language and a pure-Python SDK spanning web, AI, cloud, data, security and robotics | Python, CLI, TUI |
+| [CODEATLAS](https://github.com/notebookworrk-cyber/codeatlas) | Local-first architecture analyser: dependency graphs, change impact, Git intelligence and code health | FastAPI, React, Tree-sitter |
+| [GestureLink](https://github.com/notebookworrk-cyber/gesture-link) | Browser gesture workspace: sign reader, air whiteboard, gesture camera and training studio | React, TypeScript, MediaPipe |
+| [ClipForge](https://github.com/notebookworrk-cyber/clipforge) | Local alternative to cloud short-video tools: transcription, ranked clips, face-aware reframing and captions | Python, FFmpeg, Whisper |
+| [StudentOS ONE](https://github.com/notebookworrk-cyber/studentos-one) | Local-first student OS: notes, planner, focus timer, progress and an honest AI Hub | React, Dexie, IndexedDB |
+| [DEAD SIGNAL](https://github.com/notebookworrk-cyber/dead-signal) | Godot exploration/combat game with drone, districts and a 399-check headless test suite | Godot 4.7, GDScript |
 
-## 🛠 Tech Stack
+Other active work includes [Meridian](https://github.com/notebookworrk-cyber/notebookworrk-cyber.github.io), a study operating system deployed on GitHub Pages, [NOVA Desk](https://github.com/notebookworrk-cyber/nova-desk), a Windows diagnostics tool, [StudentOS](https://github.com/notebookworrk-cyber/studentos) desktop, and [LuckyLang](https://github.com/notebookworrk-cyber/luckylang).
 
-### Languages & Markup
+## Technology
 
-![Python, JavaScript, TypeScript, HTML, CSS](https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark)
+| Area | Tools I use |
+|---|---|
+| Languages | Python, TypeScript, JavaScript, GDScript, some Rust |
+| Front end | React, Vite, Tailwind, React Flow, IndexedDB/Dexie |
+| Back end | FastAPI, Pydantic, SQLAlchemy, SQLite, standard-library HTTP servers |
+| AI & vision | MediaPipe, local Whisper, OpenCV, face-aware crop heuristics |
+| Desktop & games | Electron, Godot 4, PySide6 |
+| Tooling | Vitest, pytest, Playwright, Git, GitHub Actions |
 
-**Programming:** `Python` · `JavaScript` · `TypeScript`
-**Markup:** `HTML5` · `CSS3`
+## Currently exploring
 
-### IDEs & Developer Tools
+- Computer vision for interaction that works without a server.
+- Local speech-to-text and video pipelines on low-end hardware.
+- Static analysis and architecture visualisation.
+- Game systems in Godot: animation retargeting, collision and procedural content.
+- Honest, measurable product documentation.
 
-![VS Code, Git, GitHub, Godot, React, Electron](https://skillicons.dev/icons?i=vscode,git,github,godot,react,electron&theme=dark)
+## Elsewhere
 
-`Visual Studio Code` · `Git` · `GitHub` · `Godot` · `React` · `Electron`
-
-### Technical Foundations
-
-`Python Basics` · `Object-Oriented Programming` · `Web Apps` · `PWA` · `Local-first Apps` · `Game Dev Basics`
-
-## 📂 Featured Projects
-
-**✦ [Meridian](https://github.com/notebookworrk-cyber/notebookworrk-cyber.github.io) — Features & technical highlights**
-
-A local-first study planner — "the line between now and later".
-
-- 5–90 min focus timer with a physical dial
-- Leverage-based chapter rack and Readiness ranges
-- Focus Shield cost screen, weekly Statement card, reminders
-- Offline PWA with JSON backup
-
-**Skills:** HTML, CSS, JavaScript, PWA.
-**Live:** https://notebookworrk-cyber.github.io/
-
-**✦ [Gesture Link](https://github.com/notebookworrk-cyber/gesture-link) — Features & technical highlights**
-
-Indian Sign Language (ISL) hand signs → text & speech, in the browser.
-
-- MediaPipe Hands vision pipeline, free, no server
-- Sign Reader, captions, air whiteboard, photo studio
-- 6-language interface
-
-**Skills:** TypeScript, MediaPipe, Web.
-**Live:** https://notebookworrk-cyber.github.io/gesture-link/
-
-**✦ [Zoya 4.0](https://github.com/notebookworrk-cyber/zoya-easy-code) — Features & technical highlights**
-
-A beginner-friendly programming language and full-stack SDK for AI, automation, web, mobile, and game development.
-
-- Pure-Python SDK with 15 modules: web, desktop, AI, cloud, IDE, data science, mobile, security, DevOps, marketplace, visual builder, export, enterprise, robotics, scientific computing
-
-**Skills:** Python, SDK design.
-
-**✦ [Lucky Portfolio](https://github.com/notebookworrk-cyber/lucky-portfolio) — Features & technical highlights**
-
-A 3D Gen-Z portfolio with live GitHub feed, project demos, and an AI chat.
-
-- ASCII jellyfish background, 3D playground, live GitHub status
-- Meridian and Gesture Link demos embedded
-
-**Skills:** HTML, CSS, JavaScript.
-**Live:** https://notebookworrk-cyber.github.io/lucky-portfolio/
-
-### More projects
-
-- [Student OS](https://github.com/notebookworrk-cyber/student-os) — Productivity suite (PWA): focus timer, tasks, AI chat, gamification
-- [StudentOS Desktop](https://github.com/notebookworrk-cyber/studentos) — Electron + React + TypeScript: tasks, notes, study planner, focus timer, local AI
-- [NOVA Desk](https://github.com/notebookworrk-cyber/nova-desk) — Windows PC maintenance / diagnostics app in Python (PySide6, SQLite, local-first)
-- [Habit Bloom](https://github.com/notebookworrk-cyber/habit-bloomv2) — Aesthetic habit tracking with dark theme and progress insights
-- [LuckyLang](https://github.com/notebookworrk-cyber/luckylang) — Educational programming language for learning & scripting
-- [Apple Scanner](https://github.com/notebookworrk-cyber/Apple-scanner-) — Apple product barcode scanner and info lookup
-
-## ☾ Currently Exploring
-
-- Mastering Python basics
-- Building Meridian and Gesture Link further
-- Writing cleaner, more maintainable programs
-- Learning TypeScript, React, Electron, and Godot
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=notebookworrk-cyber&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE&icon_color=22D3EE" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=notebookworrk-cyber&layout=compact&hide_border=true&bg_color=0B1D2A&title_color=2DD4BF&text_color=CFFAFE" />
-</p>
-
-Activity cards are provided by an external service and may occasionally be unavailable. Language statistics reflect public repository code, not every language I know.
+- Projects and live demos: [github.com/notebookworrk-cyber](https://github.com/notebookworrk-cyber)
+- Study OS live app: [notebookworrk-cyber.github.io](https://notebookworrk-cyber.github.io/)
 
 ---
 
-**✦ Code • Build • Learn ✦**
+*Building in public, one honest commit at a time.*
 
-*Building in public, one commit at a time.*
+<!-- Publish note: links to newly created repositories must be public before this README goes live. -->
